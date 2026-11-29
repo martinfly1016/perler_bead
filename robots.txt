@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://beads.mojimoon.com/sitemap.xml
+Sitemap: https://beads.mojimoon.com/sitemap-images.xml
