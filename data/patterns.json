@@ -2161,6 +2161,351 @@
       "section": "setsubun",
       "blurb": "上のひいらぎと赤の実、茶の串、下のいわしです。串が葉と魚の両方に接しているので、ドアに飾る一枚になります。串を途中で空けると、上下が分かれます。",
       "rows": [".g.....g.", "ggg.g.ggg", ".ggggggg.", "...gRg...", "....t....", "....t....", "...bbb...", "..bbbbb..", ".bbBXBBb.", "..bbbbb..", "...bbb..."]
+    },
+    {
+      "id": "lesson-house-front",
+      "title": "家の正面",
+      "category": "lesson",
+      "board": 15,
+      "blurb": "家の正面です。横8・縦6。濃茶の縁が、側面や軒と溶着する辺です。黄の窓と茶の扉はクリームの壁に接しています。この面は1枚だけ作ります。",
+      "rows": [
+        "TTTTTTTT",
+        "TCYYCCCT",
+        "TCYYCCCT",
+        "TCttttCT",
+        "TttttttT",
+        "TTTTTTTT"
+      ]
+    },
+    {
+      "id": "lesson-house-back",
+      "title": "家の裏側",
+      "category": "lesson",
+      "board": 15,
+      "blurb": "家の裏側です。正面と同じ横8・縦6で、窓と扉はありません。左右の濃茶を、側面の縦6に合わせて溶着します。この面は1枚です。",
+      "rows": [
+        "TTTTTTTT",
+        "TCCCCCCT",
+        "TCCCCCCT",
+        "TCCCCCCT",
+        "TCCCCCCT",
+        "TTTTTTTT"
+      ]
+    },
+    {
+      "id": "lesson-house-side",
+      "title": "家の側面",
+      "category": "lesson",
+      "board": 15,
+      "blurb": "家の側面です。横6・縦6。縦6を正面の縦6に合わせます。黄の窓は壁の中です。上の濃茶は屋根の裏側に入れます。同じものを2枚作ります。",
+      "rows": [
+        "TTTTTT",
+        "TCYYCT",
+        "TCYYCT",
+        "TCCCCT",
+        "TCCCCT",
+        "TTTTTT"
+      ]
+    },
+    {
+      "id": "lesson-house-roof",
+      "title": "家の屋根",
+      "category": "lesson",
+      "board": 15,
+      "blurb": "家の屋根の片面です。横8・縦4。茶の1辺が棟、濃茶の1辺が軒です。軒の横8を正面の上辺に合わせ、棟どうしを2枚で合わせます。赤は2列です。",
+      "rows": [
+        "tttttttt",
+        "RRRRRRRR",
+        "RRRRRRRR",
+        "TTTTTTTT"
+      ]
+    },
+    {
+      "id": "lesson-star",
+      "title": "立体の星",
+      "category": "lesson",
+      "board": 15,
+      "blurb": "立体にする星の片面です。中央の金の縦1列が、もう1枚と溶着する合わせ目です。同じものを2枚作り、金の列を重ねてその列だけ熱すると翼が十字に開きます。1枚なら平たいオーナメントです。",
+      "rows": [
+        ".....Y.....",
+        "....YYY....",
+        "...YYYYY...",
+        "..YY.G.YY..",
+        ".YYY.G.YYY.",
+        "YYYYYGYYYYY",
+        ".YYY.G.YYY.",
+        "..YY.G.YY..",
+        "...YYYYY...",
+        "....YYY....",
+        ".....Y....."
+      ]
+    },
+    {
+      "id": "heisei-socks",
+      "title": "ルーズソックス",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "たるませた白いソックスです。口ゴムと、たるみの横線はピンク、かかとの1粒は濃ピンクです。つま先は3粒にしてあり、1粒にはしていません。同じものを2枚置くと左右になります。",
+      "rows": [
+        ".PPPPPP.",
+        "PPPPPPPP",
+        "PWWWWWWP",
+        "WWWWWWWW",
+        "WWWWPWWW",
+        "WWWWWWWW",
+        "WWWWPWWW",
+        "WWWWWWWW",
+        ".WWWWWW.",
+        ".WWWWWW.",
+        ".WWWWpW.",
+        "..WWWW..",
+        "...WW..."
+      ]
+    },
+    {
+      "id": "heisei-photohart",
+      "title": "写真シールのハート",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "写真シールに見立てた、中まで塗ったハートです。中の黄は縦横の十字で、斜めには置いていません。枠だけのハートと違い、中の穴は空けません。",
+      "rows": [
+        ".PP.....PP.",
+        "PPP.....PPP",
+        "PPPPPPPPPPP",
+        "PPP..Y..PPP",
+        "PP.YYYYY.PP",
+        "PPP..Y..PPP",
+        ".PPPPPPPPP.",
+        "..PPPPPPP..",
+        "...PPPPP...",
+        "....PPP....",
+        ".....P....."
+      ]
+    },
+    {
+      "id": "heisei-strap",
+      "title": "星のストラップ",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "星の下に、ピンクとラベンダーを交互にした紐です。紐は2粒幅で、星の一番下の列に接しています。先のピンク4粒が、指にかける結びです。",
+      "rows": [
+        "....Y....",
+        "...YYY...",
+        "YYYYYYYYY",
+        "..YYYYY..",
+        ".YYYYYYY.",
+        "YYYYYYYYY",
+        "...PP....",
+        "...LL....",
+        "...PP....",
+        "...YY....",
+        "...PP....",
+        "..PPPP..."
+      ]
+    },
+    {
+      "id": "heisei-pin",
+      "title": "ハートのヘアピン",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "ハートの下に、濃茶の台を2列つけたヘアピンです。台はハートの先に接しています。台を1列に減らすと、髪にかけたとき折れやすくなります。",
+      "rows": [
+        ".PP.PP.",
+        "PPPPPPP",
+        "PPPPPPP",
+        ".PPPPP.",
+        "..PPP..",
+        "...P...",
+        ".TTTTT.",
+        ".TTTTT."
+      ]
+    },
+    {
+      "id": "heisei-case",
+      "title": "透明の筆箱",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "白を透明な箱に見立て、ピンクのふちをチャックにしています。中央のハートは白の面に接したシールです。上のくぼみは空けたままです。白がなければ薄グレーで読めます。",
+      "rows": [
+        ".PPPPPPPP.",
+        "PPPPPPPPPP",
+        "PWWWWWWWWP",
+        "PW.PP.PP.P",
+        "PWWPPPPPWP",
+        "PWWWPPWWWP",
+        "PWWWWPWWWP",
+        "PPPPPPPPPP",
+        ".PPPPPPPP."
+      ]
+    },
+    {
+      "id": "shoga-ume",
+      "title": "梅",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "茶の枝に、ピンクと黄の梅を三つつけています。どの花も枝の茶に辺で接しています。角だけで触れている花はありません。門松の脇の梅とは別に、一枝で使えます。",
+      "rows": [
+        "......P......",
+        ".....PYP.....",
+        "......P......",
+        "......t......",
+        "......t.P....",
+        "......tPYP...",
+        "......t.P....",
+        "....ttt......",
+        "...tP........",
+        "...PYP.......",
+        "...tP........",
+        "..tt.........",
+        ".tt.........."
+      ]
+    },
+    {
+      "id": "shoga-ema",
+      "title": "絵馬",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "上に紐、中央に穴、中に赤の印を置いた絵馬です。穴の左右は黄でつながっているので、紐を通す隙間だけが空いています。穴を埋めると絵馬ではなく板になります。文字は入れていません。",
+      "rows": [
+        "......t......",
+        ".....ttt.....",
+        "....YY.YY....",
+        "...YYYYYYY...",
+        "..YYYYYYYYY..",
+        ".YYY.RRR.YYY.",
+        "YYYYY.R.YYYYY",
+        ".YYY.RRR.YYY.",
+        "..YYYYYYYYY..",
+        "...YYYYYYY...",
+        "....YYYYY...."
+      ]
+    },
+    {
+      "id": "shoga-fuji",
+      "title": "富士と初日",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "左上に赤い太陽、青の空、下に白い富士です。山頂の白は空の青に接しています。太陽は空の中で、山には重なっていません。",
+      "rows": [
+        "RRBBBBBBBBB",
+        "RRBBBBBBBBB",
+        "BBBBBBBBBBB",
+        ".....W.....",
+        "....WWW....",
+        "...WWWWW...",
+        "..WWWWWWW..",
+        ".WWWWWWWWW.",
+        "WWWWWWWWWWW"
+      ]
+    },
+    {
+      "id": "shoga-otoshidama",
+      "title": "お年玉",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "赤枠の袋に、中央の金の水引です。水引の上下の金は、横一列の金に接しています。中に文字や金額は入れていません。名前はエディタで足せます。",
+      "rows": [
+        "RRRRRRRRRRR",
+        "RWWWWWWWWWR",
+        "RWWWWWWWWWR",
+        "RWWW.G.WWWR",
+        "RWWGGGGGWWR",
+        "RWWW.G.WWWR",
+        "RWWWWWWWWWR",
+        "RWWWWWWWWWR",
+        "RRRRRRRRRRR"
+      ]
+    },
+    {
+      "id": "shoga-hamaya",
+      "title": "破魔矢",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "金の鏃、赤の軸、白の羽根です。羽根は軸の赤に接しています。軸を空けると、先と羽根が分かれます。金がなければ黄で読めます。",
+      "rows": [
+        "......G......",
+        ".....GGG.....",
+        "......R......",
+        "......R......",
+        "......R......",
+        "......R......",
+        "......R......",
+        ".....WRW.....",
+        "....WWRWW....",
+        "...WWWRWWW...",
+        "....WWRWW....",
+        ".....WRW....."
+      ]
+    },
+    {
+      "id": "oshare-bookmark",
+      "title": "しまのしおり",
+      "category": "oshare",
+      "board": 15,
+      "section": "oshare-extra",
+      "blurb": "幅5のしおりです。プラムとクリームのしまに、下へカーキの房をつけています。房の輪は下の段で閉じています。幅を1列にすると折れます。",
+      "rows": [
+        "uuuuu",
+        "uCCCu",
+        "uCCCu",
+        "uuuuu",
+        "uCCCu",
+        "uCCCu",
+        "uuuuu",
+        ".kkk.",
+        ".k.k.",
+        ".k.k.",
+        ".kkk.",
+        "..k..",
+        "..k..",
+        ".kkk."
+      ]
+    },
+    {
+      "id": "oshare-moon",
+      "title": "くすみの三日月",
+      "category": "oshare",
+      "board": 15,
+      "section": "oshare-extra",
+      "blurb": "プラムの三日月です。左上の黄1粒は月に接した星です。離すと星だけ落ちます。月の内側、右側は空けたままです。",
+      "rows": [
+        "..Yuuuu..",
+        "..uuuuuuu",
+        ".uuuu....",
+        "uuuu.....",
+        "uuuu.....",
+        "uuuu.....",
+        ".uuuu....",
+        "..uuuuuuu",
+        "...uuuu.."
+      ]
+    },
+    {
+      "id": "oshare-window",
+      "title": "窓格子",
+      "category": "oshare",
+      "board": 15,
+      "section": "oshare-extra",
+      "blurb": "青緑の桟とクリームの窓です。横の桟と縦の桟は中央で交差しています。下の青緑は窓台です。枠を先に置くと、中のクリームを数え間違えません。",
+      "rows": [
+        "zzzzzzzzzzz",
+        "zCCCCzCCCCz",
+        "zCCCCzCCCCz",
+        "zCCCCzCCCCz",
+        "zzzzzzzzzzz",
+        "zCCCCzCCCCz",
+        "zCCCCzCCCCz",
+        "zCCCCzCCCCz",
+        "zzzzzzzzzzz",
+        "....zzz....",
+        "....zzz....",
+        "...zzzzz..."
+      ]
     }
   ]
 }

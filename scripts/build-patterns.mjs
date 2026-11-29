@@ -161,15 +161,20 @@ function writeSvg(file, svg) {
     writeFileSync(file, svg);
 }
 
+function patternAlt(pattern, info) {
+    return `アイロンビーズ 図案 ${pattern.title}（${info.w}×${info.h}）`;
+}
+
 function card(pattern, legend) {
     const info = stats(pattern, legend);
-    const { svg, pixelW, pixelH } = svgFromRows(pattern.rows, legend, pattern.title + 'のビーズ図案');
+    const label = patternAlt(pattern, info);
+    const { svg, pixelW, pixelH } = svgFromRows(pattern.rows, legend, label);
     writeSvg(join(root, 'patterns/previews', pattern.id + '.svg'), svg);
     const counts = info.list.map(([hex, count]) => {
         return `<li><span class="dot" style="background:${esc(hex)}"></span>${esc(nameByHex.get(hex.toUpperCase()))} <b>${count}</b></li>`;
     }).join('');
     return `<article class="pattern-card" id="${esc(pattern.id)}">
-<a class="pattern-shot" href="/?pattern=${esc(pattern.id)}"><img src="/patterns/previews/${esc(pattern.id)}.svg" width="${pixelW}" height="${pixelH}" alt="${esc(pattern.title)}のビーズ図案"></a>
+<a class="pattern-shot" href="/?pattern=${esc(pattern.id)}"><img src="/patterns/previews/${esc(pattern.id)}.svg" width="${pixelW}" height="${pixelH}" alt="${esc(label)}" loading="lazy" decoding="async"></a>
 <h3>${esc(pattern.title)}</h3>
 <p class="pattern-blurb">${esc(pattern.blurb)}</p>
 <p class="pattern-meta">モチーフ ${info.w}×${info.h} · ボード ${pattern.board}×${pattern.board} · ${info.total}粒</p>
@@ -200,21 +205,47 @@ function groupPatterns(data, key) {
 }
 
 const shownPatterns = new Set();
+const pageImages = [];
 
 function fillHtml(file, data) {
     const full = join(root, file);
     let html = readFileSync(full, 'utf8');
     const re = /<!-- @patterns (\S+) -->[\s\S]*?<!-- @\/patterns \1 -->/g;
     let count = 0;
+    const images = [];
+    const seen = new Set();
     html = html.replace(re, (match, key) => {
         count += 1;
         const group = groupPatterns(data, key);
-        group.forEach((item) => shownPatterns.add(item.id));
+        group.forEach((item) => {
+            shownPatterns.add(item.id);
+            if (seen.has(item.id)) return;
+            seen.add(item.id);
+            const info = stats(item, data.legend);
+            images.push({
+                loc: 'https://beads.mojimoon.com/patterns/previews/' + item.id + '.svg',
+                title: patternAlt(item, info)
+            });
+        });
         const cards = group.map((item) => card(item, data.legend)).join('\n');
         return `<!-- @patterns ${key} -->\n${cards}\n<!-- @/patterns ${key} -->`;
     });
     if (!count) throw new Error('no pattern markers in ' + file);
     writeFileSync(full, html);
+    const slug = file.replace(/\.html$/, '');
+    pageImages.push({ loc: 'https://beads.mojimoon.com/' + slug, images });
+}
+
+function writeImageSitemap() {
+    const blocks = pageImages.map((page) => {
+        const imgs = page.images.map((image) => {
+            return `    <image:image>\n      <image:loc>${esc(image.loc)}</image:loc>\n      <image:title>${esc(image.title)}</image:title>\n    </image:image>`;
+        }).join('\n');
+        return `  <url>\n    <loc>${esc(page.loc)}</loc>\n${imgs}\n  </url>`;
+    }).join('\n');
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n${blocks}\n</urlset>\n`;
+    writeFileSync(join(root, 'sitemap-images.xml'), xml);
+    console.log('image sitemap', pageImages.reduce((sum, page) => sum + page.images.length, 0));
 }
 
 function diagramRows() {
@@ -386,6 +417,7 @@ writeDiagrams(catalog);
 for (const file of ['zuan.html', 'christmas.html', 'fuyu.html', 'oshogatsu.html', 'aquabeads.html', 'perler.html', 'nanobeads.html', 'rittai.html', 'oshare.html', 'kantan.html', 'kyoryu-umi.html', 'sweets.html', 'heisei-retro.html', 'moji.html', 'kisetsu.html']) {
     fillHtml(file, catalog);
 }
+writeImageSitemap();
 for (const pattern of catalog.patterns) {
     if (!shownPatterns.has(pattern.id)) throw new Error('not on a page ' + pattern.id);
 }

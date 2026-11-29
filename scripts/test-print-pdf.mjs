@@ -293,7 +293,7 @@ async function main() {
                 }
                 if (path === '/zuan') {
                     const count = await page.$$eval('a.pattern-print', (nodes) => nodes.length);
-                    assert(count === 51, 'zuan print buttons ' + count);
+                    assert(count === 54, 'zuan print buttons ' + count);
                     const href = await page.$eval('a.pattern-print', (node) => node.getAttribute('href'));
                     assert(href.includes('pdf=1') && href.includes('pattern='), 'print href ' + href);
                 }
@@ -385,19 +385,19 @@ async function main() {
         report.push('58x58 pdf ok pages=' + bigPages.length + ' beads=' + big.counts.total);
 
         const cardCounts = {
-            '/zuan': 51,
+            '/zuan': 54,
             '/christmas': 44,
             '/fuyu': 12,
-            '/oshogatsu': 9,
+            '/oshogatsu': 14,
             '/aquabeads': 4,
             '/perler': 4,
             '/nanobeads': 4,
-            '/rittai': 3,
-            '/oshare': 15,
+            '/rittai': 8,
+            '/oshare': 18,
             '/kantan': 15,
             '/kyoryu-umi': 15,
             '/sweets': 12,
-            '/heisei-retro': 10,
+            '/heisei-retro': 15,
             '/moji': 48,
             '/kisetsu': 10
         };
