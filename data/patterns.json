@@ -2506,6 +2506,225 @@
         "....zzz....",
         "...zzzzz..."
       ]
+    },
+    {
+      "id": "shoga-hitsuji-kao",
+      "title": "未年のひつじの顔",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "2027年未年の、正面から見たひつじです。上の毛の山は、その下の白と接しています。耳の茶は顔の端に接しています。横向きの全身より粒が少なく、マグネットやポチ袋のかざりに向きます。",
+      "rows": [
+        "..W...W...W..",
+        ".WWW.WWW.WWW.",
+        "tWWWWWWWWWWWt",
+        "tW.XX.W.XX.Wt",
+        "WWWWWWWWWWWWW",
+        "WWW..ttt..WWW",
+        "WWWW.t.t.WWWW",
+        ".WWWWWWWWWWW.",
+        "..WWWWWWWWW.."
+      ]
+    },
+    {
+      "id": "shoga-shishi",
+      "title": "獅子舞",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "金の角、緑のたてがみ、赤の顔、白の歯です。口の左右は緑でつながっているので、口の中を空けても頭は一枚です。角はたてがみに接しています。特定の神社や祭の獅子頭を写したものではありません。",
+      "rows": [
+        "..G.......G..",
+        ".GGG.....GGG.",
+        "ggggggggggggg",
+        "gYYYYYYYYYYYg",
+        "gRRRRRRRRRRRg",
+        "gRRWWW.WWWRRg",
+        "gRRWXW.WXWRRg",
+        "gRRWWW.WWWRRg",
+        "gRRRRGRRRRRRg",
+        "ggRR.....RRgg",
+        "ggWWWWWWWWWgg",
+        ".ggggggggggg.",
+        "ggggggggggggg"
+      ]
+    },
+    {
+      "id": "shoga-pochi",
+      "title": "ポチ袋",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "ふた付きの小さな封筒です。お年玉の袋とは別に、上を三角にしています。中の梅は白に接しています。紙のポチ袋に貼るか、そのまま袋の形で使えます。",
+      "rows": [
+        "....PPP....",
+        "...PPPPP...",
+        "..PP.Y.PP..",
+        ".PP.YYY.PP.",
+        "PPPPPPPPPPP",
+        "PWWWWWWWWWP",
+        "PWWW.P.WWWP",
+        "PWW.PYP.WWP",
+        "PWWW.P.WWWP",
+        "PWWWWWWWWWP",
+        "PPPPPPPPPPP"
+      ]
+    },
+    {
+      "id": "shoga-mizu",
+      "title": "水引",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "紙のポチ袋に貼る水引です。金の輪は中央の赤で一つになっています。輪を赤から離すと、左右が分かれます。金がなければ黄で読めます。",
+      "rows": [
+        "GG.........GG",
+        "GGGG.....GGGG",
+        "GG.GGGGGGG.GG",
+        "..GGGRRRGGG..",
+        "....GGRGG....",
+        ".....RRR.....",
+        "....GGRGG....",
+        "..GGGRRRGGG..",
+        "GG.GGGGGGG.GG",
+        "GGGG.....GGGG",
+        "GG.........GG"
+      ]
+    },
+    {
+      "id": "shoga-hane",
+      "title": "羽根",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "羽子板と対で使う羽根です。三枚の白は根元の白でつながり、その下の赤に接しています。羽を赤から離すと、羽だけが落ちます。",
+      "rows": [
+        "W.....W.....W",
+        "WWW...W...WWW",
+        ".WWW.WWW.WWW.",
+        "..WWWWWWWWW..",
+        "...WWWWWWW...",
+        ".....RRR.....",
+        "....RRRRR....",
+        ".....RRR.....",
+        "......R......"
+      ]
+    },
+    {
+      "id": "shoga-omamori",
+      "title": "お守り",
+      "category": "newyear",
+      "board": 15,
+      "blurb": "上のピンクが紐、下が赤の袋です。紐は袋の赤と接しています。中央の金3粒は黄の中に置いています。文字は入れていません。",
+      "rows": [
+        "....PPP....",
+        "....PPP....",
+        "...PPPPP...",
+        ".PRRRRRRRP.",
+        "PPRYYYYYRPP",
+        "PPRYGGGYRPP",
+        "PPRYYYYYRPP",
+        ".PRRRRRRRP.",
+        "..RRRRRRR..",
+        "...RRRRR...",
+        "....RRR...."
+      ]
+    },
+    {
+      "id": "heisei-cd",
+      "title": "ハートのCD",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei",
+      "blurb": "ラベンダーのふちに、ピンクの円盤、中に黄のハートです。ハートはピンクに接しています。中央の穴は空けていません。空けるとハートが落ちます。レーベルの文字は入れていません。",
+      "rows": [
+        "..LLLLLLLLL..",
+        ".LLPPPPPPPLL.",
+        "LLPPPPPPPPPLL",
+        "LPP.YY.YY.PPL",
+        "LPPYYYYYYYPPL",
+        "LPPP.YYY.PPPL",
+        "LPPPP.Y.PPPPL",
+        "LPPPPPPPPPPPL",
+        "LLPPPPPPPPPLL",
+        ".LLPPPPPPPLL.",
+        "..LLLLLLLLL.."
+      ]
+    },
+    {
+      "id": "heisei-mirror",
+      "title": "ハートの手鏡",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei",
+      "blurb": "丸い手鏡です。白を鏡に見立て、中に黄のハートを置いています。柄は枠の下と接しています。柄を離すと、鏡と柄が二つになります。",
+      "rows": [
+        "..PPPPPPPP..",
+        ".PPWWWWWWPP.",
+        "PPWYY.YYWWPP",
+        "PPWYYYYYWWPP",
+        "PPWWYYYWWWPP",
+        "PPWWWYWWWWPP",
+        "PPWWWWWWWWPP",
+        ".PPWWWWWWPP.",
+        "..PPPPPPPP..",
+        "....PPPP....",
+        ".....PP.....",
+        "...PPPPPP..."
+      ]
+    },
+    {
+      "id": "heisei-scrunchie",
+      "title": "シュシュ",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei",
+      "blurb": "輪にしたシュシュです。輪は2粒で、中は空けています。下の結びは輪のピンクに接しています。結びを離すと、輪と結びが分かれます。",
+      "rows": [
+        "..PPPPPPPP..",
+        ".PP......PP.",
+        "PP........PP",
+        "PP........PP",
+        "PP........PP",
+        ".PP......PP.",
+        "..PPPPPPPP..",
+        "...PPYYPP...",
+        "..PP.YY.PP..",
+        ".PP.....PP..",
+        "..PP.....PP."
+      ]
+    },
+    {
+      "id": "heisei-sandal",
+      "title": "厚底サンダル",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "横から見た厚底サンダルです。靴底はピンク2列、その上が黄の台です。上のストラップは台の黄に接しています。特定のブランドのマークは入れていません。",
+      "rows": [
+        "......PPPPP..",
+        ".....PP.PPP..",
+        "...PPP...PP..",
+        "..PP.....PP..",
+        ".YYYYYYYYYYY.",
+        "PPPPPPPPPPPPP",
+        "PPPPPPPPPPPPP"
+      ]
+    },
+    {
+      "id": "heisei-nail",
+      "title": "ハートのネイル",
+      "category": "heisei",
+      "board": 15,
+      "section": "heisei-wear",
+      "blurb": "先が白いネイルです。中のハートはピンクに接しています。ハートを離すと、中だけが落ちます。一枚のチップとして使えます。",
+      "rows": [
+        "...WW...",
+        "..WWWW..",
+        ".WWWWWW.",
+        "PPPPPPPP",
+        "PP.YY.PP",
+        "PPYYYYPP",
+        "PP.YY.PP",
+        ".PPPPPP.",
+        "..PPPP..",
+        "...PP..."
+      ]
     }
   ]
 }
