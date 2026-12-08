@@ -388,7 +388,7 @@ async function main() {
             '/zuan': 54,
             '/christmas': 44,
             '/fuyu': 12,
-            '/oshogatsu': 14,
+            '/oshogatsu': 20,
             '/aquabeads': 4,
             '/perler': 4,
             '/nanobeads': 4,
@@ -397,7 +397,7 @@ async function main() {
             '/kantan': 15,
             '/kyoryu-umi': 15,
             '/sweets': 12,
-            '/heisei-retro': 15,
+            '/heisei-retro': 20,
             '/moji': 48,
             '/kisetsu': 10
         };

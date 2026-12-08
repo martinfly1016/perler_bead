@@ -958,7 +958,8 @@ a {
     margin-top: 6px;
 }
 
-.seo-footer details {
+.seo-footer details,
+.content-page details {
     margin: 8px 0;
     background: #fff;
     border: 1.5px solid #FBE3EC;
@@ -966,7 +967,8 @@ a {
     padding: 8px 12px;
 }
 
-.seo-footer summary {
+.seo-footer summary,
+.content-page summary {
     cursor: pointer;
     font-weight: 700;
 }
